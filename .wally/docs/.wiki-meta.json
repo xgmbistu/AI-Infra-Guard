@@ -1,0 +1,1422 @@
+{
+  "generator": "wally-codewiki",
+  "language": "zh-CN",
+  "workspaceMode": "single-repo",
+  "generatedAt": "2026-11-29T08:23:24Z",
+  "commitHash": "b3a376786da1e1c07d44bee99a59ccf27e49bc2b",
+  "branch": "chore/wally-init-20261129-c78042",
+  "mode": "full",
+  "pageCount": 36,
+  "skippedHumanPages": [],
+  "driftWarnings": [],
+  "pageOrder": [
+    "INDEX.md",
+    "architecture/agent-worker.md",
+    "architecture/data-and-adapter.md",
+    "architecture/index.md",
+    "architecture/module-dep-matrix.md",
+    "architecture/scan-engine.md",
+    "architecture/ui-and-cli.md",
+    "architecture/webserver-api.md",
+    "business/agent-scan.md",
+    "business/ai-infra-scan.md",
+    "business/domain-models/index.md",
+    "business/index.md",
+    "business/mcp-scan.md",
+    "business/model-redteam.md",
+    "business/skill-scan.md",
+    "contracts/api-reference.md",
+    "contracts/api/knowledge-and-models.md",
+    "contracts/api/task-api.md",
+    "contracts/api/tasks-and-system.md",
+    "contracts/configuration.md",
+    "contracts/error-codes.md",
+    "integrations/downstream/api-checker.md",
+    "integrations/downstream/llm-gateway.md",
+    "integrations/downstream/python-scanners.md",
+    "integrations/downstream/task-server.md",
+    "integrations/index.md",
+    "integrations/topology-and-mapping.md",
+    "operations/boundary.md",
+    "operations/deployment-and-runtime.md",
+    "operations/dev-and-test.md",
+    "operations/pitfalls-and-adr.md",
+    "operations/runbook-and-observability.md",
+    "overview/business-architecture.md",
+    "overview/callchain-panorama.md",
+    "overview/glossary.md",
+    "overview/system-architecture.md"
+  ],
+  "fileToDocs": {
+    ".github/workflows/create-release.yml": [
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    ".github/workflows/docker-publish.yml": [
+      "operations/dev-and-test.md"
+    ],
+    ".github/workflows/go-test.yml": [
+      "operations/dev-and-test.md"
+    ],
+    ".github/workflows/yaml-lint.yml": [
+      "operations/dev-and-test.md"
+    ],
+    ".wally/docs/overview/glossary.md": [
+      "operations/boundary.md"
+    ],
+    "AIG-PromptSecurity/cli/aig_logger.py": [
+      "integrations/downstream/python-scanners.md"
+    ],
+    "AIG-PromptSecurity/cli/red_team_runner.py": [
+      "integrations/downstream/python-scanners.md"
+    ],
+    "AIG-PromptSecurity/cli_run.py": [
+      "integrations/downstream/python-scanners.md"
+    ],
+    "AIG-PromptSecurity/deepteam/red_teamer/red_teamer.py": [
+      "integrations/downstream/python-scanners.md"
+    ],
+    "CODEBUDDY.md": [
+      "operations/dev-and-test.md"
+    ],
+    "Dockerfile": [
+      "architecture/ui-and-cli.md",
+      "contracts/configuration.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "Dockerfile_Agent": [
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "agent-scan/README.md": [
+      "operations/dev-and-test.md"
+    ],
+    "agent-scan/agent_scan/main.py": [
+      "integrations/downstream/python-scanners.md",
+      "operations/boundary.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "agent-scan/agent_scan/utils/aig_logger.py": [
+      "integrations/downstream/python-scanners.md"
+    ],
+    "cmd/agent/main.go": [
+      "architecture/agent-worker.md",
+      "architecture/index.md",
+      "contracts/configuration.md",
+      "overview/system-architecture.md"
+    ],
+    "cmd/cli/cmd/api_checker.go": [
+      "architecture/ui-and-cli.md",
+      "contracts/configuration.md",
+      "integrations/downstream/api-checker.md",
+      "integrations/index.md"
+    ],
+    "cmd/cli/cmd/root.go": [
+      "architecture/index.md",
+      "architecture/ui-and-cli.md"
+    ],
+    "cmd/cli/cmd/scan.go": [
+      "architecture/ui-and-cli.md",
+      "contracts/configuration.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "cmd/cli/cmd/webserver.go": [
+      "architecture/ui-and-cli.md",
+      "contracts/configuration.md",
+      "overview/system-architecture.md"
+    ],
+    "cmd/cli/main.go": [
+      "architecture/ui-and-cli.md"
+    ],
+    "cmd/yamlcheck/main.go": [
+      "operations/dev-and-test.md"
+    ],
+    "common/agent/agent.go": [
+      "architecture/agent-worker.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/ai-infra-scan.md",
+      "business/index.md",
+      "business/mcp-scan.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "common/agent/agent_task.go": [
+      "business/agent-scan.md",
+      "business/index.md",
+      "contracts/api/task-api.md",
+      "integrations/downstream/python-scanners.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "common/agent/mcp_task.go": [
+      "business/index.md",
+      "business/mcp-scan.md",
+      "business/skill-scan.md",
+      "integrations/downstream/python-scanners.md",
+      "integrations/downstream/task-server.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "common/agent/parse_cmdline.go": [
+      "business/agent-scan.md",
+      "business/ai-infra-scan.md",
+      "business/domain-models/index.md",
+      "business/index.md",
+      "business/mcp-scan.md",
+      "business/model-redteam.md",
+      "business/skill-scan.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/python-scanners.md",
+      "integrations/downstream/task-server.md",
+      "integrations/topology-and-mapping.md",
+      "operations/boundary.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/callchain-panorama.md"
+    ],
+    "common/agent/prompt_tasks.go": [
+      "business/index.md",
+      "business/model-redteam.md",
+      "contracts/configuration.md",
+      "integrations/downstream/python-scanners.md",
+      "integrations/downstream/task-server.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "common/agent/skill_task.go": [
+      "business/index.md",
+      "business/skill-scan.md",
+      "integrations/downstream/python-scanners.md",
+      "integrations/downstream/task-server.md",
+      "integrations/topology-and-mapping.md",
+      "operations/boundary.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "common/agent/tasks.go": [
+      "architecture/module-dep-matrix.md",
+      "business/ai-infra-scan.md",
+      "business/index.md",
+      "integrations/downstream/llm-gateway.md",
+      "overview/callchain-panorama.md"
+    ],
+    "common/agent/types.go": [
+      "architecture/agent-worker.md",
+      "business/agent-scan.md",
+      "business/domain-models/index.md",
+      "business/index.md",
+      "contracts/api/task-api.md",
+      "integrations/topology-and-mapping.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md"
+    ],
+    "common/apichecker/proxy.go": [
+      "contracts/api-reference.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/api-checker.md",
+      "integrations/index.md"
+    ],
+    "common/apichecker/proxy_transport_test.go": [
+      "integrations/downstream/api-checker.md"
+    ],
+    "common/fingerprints/parser/parser.go": [
+      "architecture/scan-engine.md",
+      "overview/glossary.md"
+    ],
+    "common/fingerprints/parser/synax.go": [
+      "architecture/index.md",
+      "architecture/scan-engine.md",
+      "overview/business-architecture.md"
+    ],
+    "common/fingerprints/parser/token.go": [
+      "architecture/scan-engine.md"
+    ],
+    "common/fingerprints/preload/mlfow.go": [
+      "architecture/scan-engine.md"
+    ],
+    "common/fingerprints/preload/preload.go": [
+      "architecture/module-dep-matrix.md",
+      "architecture/scan-engine.md",
+      "business/ai-infra-scan.md"
+    ],
+    "common/fingerprints/preload/version_range.go": [
+      "architecture/scan-engine.md"
+    ],
+    "common/middleware/request_logger.go": [
+      "architecture/data-and-adapter.md"
+    ],
+    "common/middleware/trpc.go": [
+      "architecture/data-and-adapter.md"
+    ],
+    "common/runner/runner.go": [
+      "architecture/index.md",
+      "architecture/scan-engine.md",
+      "business/ai-infra-scan.md",
+      "business/domain-models/index.md",
+      "integrations/downstream/task-server.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md"
+    ],
+    "common/utils/api.go": [
+      "architecture/data-and-adapter.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "business/model-redteam.md",
+      "integrations/downstream/task-server.md",
+      "integrations/index.md",
+      "overview/callchain-panorama.md"
+    ],
+    "common/utils/chromium/screenshot.go": [
+      "integrations/index.md"
+    ],
+    "common/utils/models/openai.go": [
+      "architecture/data-and-adapter.md",
+      "integrations/downstream/llm-gateway.md",
+      "integrations/index.md"
+    ],
+    "common/utils/models/openai_stream_retry_test.go": [
+      "integrations/downstream/llm-gateway.md"
+    ],
+    "common/utils/runtime_paths.go": [
+      "architecture/data-and-adapter.md",
+      "business/agent-scan.md",
+      "business/mcp-scan.md",
+      "business/model-redteam.md",
+      "business/skill-scan.md",
+      "contracts/configuration.md",
+      "integrations/downstream/python-scanners.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md",
+      "operations/runbook-and-observability.md",
+      "overview/system-architecture.md"
+    ],
+    "common/utils/utils.go": [
+      "architecture/data-and-adapter.md",
+      "business/agent-scan.md",
+      "business/mcp-scan.md",
+      "business/model-redteam.md",
+      "business/skill-scan.md",
+      "integrations/downstream/python-scanners.md",
+      "operations/boundary.md",
+      "operations/dev-and-test.md"
+    ],
+    "common/websocket/agent.go": [
+      "architecture/agent-worker.md",
+      "architecture/module-dep-matrix.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/callchain-panorama.md"
+    ],
+    "common/websocket/api.go": [
+      "business/agent-scan.md",
+      "business/ai-infra-scan.md",
+      "business/index.md",
+      "business/mcp-scan.md",
+      "business/model-redteam.md",
+      "business/skill-scan.md",
+      "contracts/api-reference.md",
+      "contracts/api/task-api.md",
+      "contracts/error-codes.md",
+      "integrations/topology-and-mapping.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md"
+    ],
+    "common/websocket/api_test.go": [
+      "operations/dev-and-test.md"
+    ],
+    "common/websocket/config.go": [
+      "contracts/configuration.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "common/websocket/knowledge2_api.go": [
+      "business/domain-models/index.md",
+      "contracts/api/knowledge-and-models.md",
+      "contracts/error-codes.md"
+    ],
+    "common/websocket/knowledge_api.go": [
+      "business/domain-models/index.md",
+      "contracts/api/knowledge-and-models.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/task-server.md"
+    ],
+    "common/websocket/mcp_server.go": [
+      "contracts/api-reference.md",
+      "contracts/api/knowledge-and-models.md"
+    ],
+    "common/websocket/model_api.go": [
+      "contracts/api/knowledge-and-models.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/llm-gateway.md"
+    ],
+    "common/websocket/server.go": [
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/webserver-api.md",
+      "business/index.md",
+      "contracts/api-reference.md",
+      "contracts/api/tasks-and-system.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/api-checker.md",
+      "integrations/downstream/task-server.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/system-architecture.md"
+    ],
+    "common/websocket/sse_manager.go": [
+      "architecture/webserver-api.md",
+      "contracts/api/tasks-and-system.md",
+      "contracts/error-codes.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "common/websocket/task.go": [
+      "architecture/webserver-api.md",
+      "business/domain-models/index.md",
+      "business/index.md",
+      "contracts/api/task-api.md",
+      "contracts/api/tasks-and-system.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/task-server.md",
+      "integrations/topology-and-mapping.md",
+      "overview/glossary.md"
+    ],
+    "common/websocket/task_manager.go": [
+      "architecture/agent-worker.md",
+      "architecture/module-dep-matrix.md",
+      "business/agent-scan.md",
+      "business/ai-infra-scan.md",
+      "business/index.md",
+      "business/mcp-scan.md",
+      "business/model-redteam.md",
+      "business/skill-scan.md",
+      "contracts/api/tasks-and-system.md",
+      "contracts/error-codes.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "common/websocket/types.go": [
+      "architecture/webserver-api.md",
+      "contracts/api-reference.md"
+    ],
+    "common/websocket/update_api.go": [
+      "contracts/api-reference.md",
+      "contracts/api/tasks-and-system.md",
+      "contracts/error-codes.md",
+      "integrations/index.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "common/websocket/update_api_test.go": [
+      "operations/dev-and-test.md"
+    ],
+    "common/websocket/version_api.go": [
+      "contracts/api/tasks-and-system.md",
+      "contracts/error-codes.md",
+      "operations/boundary.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "common/websocket/websocket.go": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "docker-compose.images.yml": [
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "docker-compose.yml": [
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "frontend/package.json": [
+      "architecture/ui-and-cli.md"
+    ],
+    "frontend/src/App.tsx": [
+      "architecture/index.md",
+      "architecture/ui-and-cli.md"
+    ],
+    "frontend/src/components/App.tsx": [
+      "architecture/ui-and-cli.md"
+    ],
+    "frontend/src/components/ChatArea.tsx": [
+      "architecture/ui-and-cli.md"
+    ],
+    "frontend/src/config/env.ts": [
+      "architecture/ui-and-cli.md"
+    ],
+    "frontend/src/main.tsx": [
+      "architecture/ui-and-cli.md"
+    ],
+    "go.mod": [
+      "operations/boundary.md",
+      "operations/dev-and-test.md"
+    ],
+    "internal/gologger/gologger.go": [
+      "contracts/configuration.md"
+    ],
+    "internal/mcp/plugins.go": [
+      "architecture/scan-engine.md",
+      "integrations/downstream/llm-gateway.md"
+    ],
+    "internal/mcp/scanner.go": [
+      "architecture/index.md",
+      "architecture/scan-engine.md",
+      "business/domain-models/index.md"
+    ],
+    "internal/options/banner.go": [
+      "operations/boundary.md"
+    ],
+    "internal/options/options.go": [
+      "architecture/ui-and-cli.md",
+      "architecture/webserver-api.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "mcp-scan/README.md": [
+      "operations/dev-and-test.md"
+    ],
+    "mcp-scan/mcp_scan/main.py": [
+      "integrations/downstream/python-scanners.md"
+    ],
+    "mcp-scan/mcp_scan/utils/aig_logger.py": [
+      "integrations/downstream/python-scanners.md"
+    ],
+    "pkg/database/agent.go": [
+      "architecture/data-and-adapter.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "pkg/database/config.go": [
+      "architecture/data-and-adapter.md",
+      "architecture/index.md",
+      "contracts/configuration.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/system-architecture.md"
+    ],
+    "pkg/database/model.go": [
+      "architecture/data-and-adapter.md",
+      "business/domain-models/index.md",
+      "contracts/configuration.md",
+      "integrations/downstream/llm-gateway.md",
+      "operations/boundary.md"
+    ],
+    "pkg/database/task.go": [
+      "architecture/agent-worker.md",
+      "architecture/data-and-adapter.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "business/index.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md"
+    ],
+    "pkg/httpx/httputil.go": [
+      "architecture/data-and-adapter.md"
+    ],
+    "pkg/httpx/httpx.go": [
+      "architecture/data-and-adapter.md",
+      "architecture/index.md"
+    ],
+    "pkg/httpx/options.go": [
+      "architecture/data-and-adapter.md"
+    ],
+    "pkg/vulstruct/advisory.go": [
+      "architecture/module-dep-matrix.md",
+      "architecture/scan-engine.md",
+      "business/ai-infra-scan.md",
+      "business/domain-models/index.md",
+      "integrations/downstream/task-server.md"
+    ],
+    "pkg/vulstruct/scanner.go": [
+      "architecture/scan-engine.md"
+    ],
+    "scripts/publish_pypi.py": [
+      "operations/dev-and-test.md"
+    ],
+    "scripts/start_agent_container.sh": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "services/api_checker/README.md": [
+      "integrations/downstream/api-checker.md"
+    ],
+    "services/api_checker/server.py": [
+      "integrations/downstream/api-checker.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "skill-scan/skill_scan/main.py": [
+      "integrations/downstream/python-scanners.md",
+      "operations/boundary.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "skill-scan/skill_scan/utils/aig_logger.py": [
+      "integrations/downstream/python-scanners.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "start.sh": [
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "trpc_go.yaml": [
+      "contracts/configuration.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/runbook-and-observability.md"
+    ]
+  },
+  "repoDeps": [],
+  "moduleTree": [
+    {
+      "page": "architecture/agent-worker.md",
+      "sourcePaths": [
+        "common/websocket/task_manager.go",
+        "common/websocket/agent.go",
+        "common/agent/agent.go",
+        "common/agent/types.go",
+        "cmd/agent/main.go",
+        "pkg/database/task.go"
+      ],
+      "dependsOn": [
+        "overview/system-architecture.md",
+        "overview/callchain-panorama.md",
+        "architecture/webserver-api.md"
+      ],
+      "usedBy": [
+        "architecture/scan-engine.md",
+        "architecture/data-and-adapter.md",
+        "integrations/downstream/task-server.md",
+        "operations/runbook-and-observability.md"
+      ]
+    },
+    {
+      "page": "architecture/data-and-adapter.md",
+      "sourcePaths": [
+        "pkg/database/config.go",
+        "pkg/database/task.go",
+        "pkg/database/model.go",
+        "pkg/database/agent.go",
+        "pkg/httpx/options.go",
+        "pkg/httpx/httpx.go",
+        "pkg/httpx/httputil.go",
+        "common/utils/api.go",
+        "common/utils/runtime_paths.go",
+        "common/utils/utils.go",
+        "common/utils/models/openai.go",
+        "common/middleware/trpc.go",
+        "common/middleware/request_logger.go"
+      ],
+      "dependsOn": [
+        "overview/system-architecture.md",
+        "architecture/webserver-api.md",
+        "architecture/agent-worker.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "integrations/downstream/task-server.md",
+        "integrations/downstream/llm-gateway.md",
+        "contracts/configuration.md",
+        "operations/deployment-and-runtime.md"
+      ]
+    },
+    {
+      "page": "architecture/index.md",
+      "sourcePaths": [
+        "cmd/cli/cmd/root.go",
+        "cmd/agent/main.go",
+        "common/websocket/server.go",
+        "common/agent/agent.go",
+        "common/runner/runner.go",
+        "common/fingerprints/parser/synax.go",
+        "pkg/database/config.go",
+        "pkg/httpx/httpx.go",
+        "frontend/src/App.tsx",
+        "internal/mcp/scanner.go"
+      ],
+      "dependsOn": [
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "architecture/module-dep-matrix.md"
+      ]
+    },
+    {
+      "page": "architecture/module-dep-matrix.md",
+      "sourcePaths": [
+        "common/websocket/server.go",
+        "common/websocket/task_manager.go",
+        "common/websocket/agent.go",
+        "common/agent/agent.go",
+        "common/agent/tasks.go",
+        "common/fingerprints/preload/preload.go",
+        "pkg/vulstruct/advisory.go",
+        "pkg/database/task.go",
+        "common/utils/api.go"
+      ],
+      "dependsOn": [
+        "architecture/index.md"
+      ],
+      "usedBy": [
+        "operations/pitfalls-and-adr.md"
+      ]
+    },
+    {
+      "page": "architecture/scan-engine.md",
+      "sourcePaths": [
+        "common/fingerprints/parser/token.go",
+        "common/fingerprints/parser/synax.go",
+        "common/fingerprints/parser/parser.go",
+        "common/fingerprints/preload/preload.go",
+        "common/fingerprints/preload/version_range.go",
+        "common/fingerprints/preload/mlfow.go",
+        "pkg/vulstruct/advisory.go",
+        "pkg/vulstruct/scanner.go",
+        "internal/mcp/scanner.go",
+        "internal/mcp/plugins.go",
+        "common/runner/runner.go"
+      ],
+      "dependsOn": [
+        "overview/system-architecture.md",
+        "architecture/agent-worker.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/python-scanners.md",
+        "integrations/downstream/task-server.md",
+        "contracts/configuration.md",
+        "operations/pitfalls-and-adr.md"
+      ]
+    },
+    {
+      "page": "architecture/ui-and-cli.md",
+      "sourcePaths": [
+        "cmd/cli/main.go",
+        "cmd/cli/cmd/root.go",
+        "cmd/cli/cmd/scan.go",
+        "cmd/cli/cmd/webserver.go",
+        "cmd/cli/cmd/api_checker.go",
+        "internal/options/options.go",
+        "frontend/src/App.tsx",
+        "frontend/src/main.tsx",
+        "frontend/src/config/env.ts",
+        "frontend/src/components/App.tsx",
+        "frontend/src/components/ChatArea.tsx",
+        "frontend/package.json",
+        "Dockerfile"
+      ],
+      "dependsOn": [
+        "overview/system-architecture.md",
+        "architecture/webserver-api.md"
+      ],
+      "usedBy": [
+        "architecture/agent-worker.md",
+        "integrations/downstream/api-checker.md",
+        "contracts/configuration.md",
+        "operations/dev-and-test.md"
+      ]
+    },
+    {
+      "page": "architecture/webserver-api.md",
+      "sourcePaths": [
+        "common/websocket/server.go",
+        "common/websocket/task.go",
+        "common/websocket/types.go",
+        "common/websocket/sse_manager.go",
+        "internal/options/options.go"
+      ],
+      "dependsOn": [
+        "overview/system-architecture.md",
+        "architecture/index.md"
+      ],
+      "usedBy": [
+        "architecture/agent-worker.md",
+        "architecture/ui-and-cli.md",
+        "contracts/api-reference.md",
+        "integrations/index.md"
+      ]
+    },
+    {
+      "page": "business/agent-scan.md",
+      "sourcePaths": [
+        "common/websocket/api.go",
+        "common/websocket/task_manager.go",
+        "common/agent/agent_task.go",
+        "common/agent/parse_cmdline.go",
+        "common/utils/runtime_paths.go",
+        "common/utils/utils.go",
+        "common/agent/types.go"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "overview/glossary.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/python-scanners.md",
+        "integrations/downstream/llm-gateway.md"
+      ]
+    },
+    {
+      "page": "business/ai-infra-scan.md",
+      "sourcePaths": [
+        "common/websocket/api.go",
+        "common/agent/tasks.go",
+        "common/runner/runner.go",
+        "common/fingerprints/preload/preload.go",
+        "pkg/vulstruct/advisory.go",
+        "common/agent/agent.go",
+        "common/agent/parse_cmdline.go",
+        "common/websocket/task_manager.go"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "overview/glossary.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/python-scanners.md",
+        "architecture/scan-engine.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/index.md",
+      "sourcePaths": [
+        "pkg/database/task.go",
+        "pkg/database/model.go",
+        "common/websocket/task.go",
+        "common/agent/types.go",
+        "common/agent/parse_cmdline.go",
+        "common/runner/runner.go",
+        "common/utils/api.go",
+        "pkg/vulstruct/advisory.go",
+        "internal/mcp/scanner.go",
+        "common/websocket/knowledge2_api.go",
+        "common/websocket/knowledge_api.go"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "overview/glossary.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "architecture/data-and-adapter.md"
+      ]
+    },
+    {
+      "page": "business/index.md",
+      "sourcePaths": [
+        "common/websocket/server.go",
+        "common/websocket/api.go",
+        "common/websocket/task.go",
+        "common/websocket/task_manager.go",
+        "common/agent/types.go",
+        "common/agent/agent.go",
+        "common/agent/tasks.go",
+        "common/agent/mcp_task.go",
+        "common/agent/prompt_tasks.go",
+        "common/agent/agent_task.go",
+        "common/agent/skill_task.go",
+        "common/agent/parse_cmdline.go",
+        "pkg/database/task.go"
+      ],
+      "dependsOn": [
+        "overview/glossary.md",
+        "overview/system-architecture.md",
+        "architecture/webserver-api.md"
+      ],
+      "usedBy": [
+        "business/ai-infra-scan.md",
+        "business/mcp-scan.md",
+        "business/model-redteam.md",
+        "business/agent-scan.md",
+        "business/skill-scan.md",
+        "business/domain-models/index.md",
+        "integrations/topology-and-mapping.md"
+      ]
+    },
+    {
+      "page": "business/mcp-scan.md",
+      "sourcePaths": [
+        "common/websocket/api.go",
+        "common/agent/mcp_task.go",
+        "common/agent/parse_cmdline.go",
+        "common/utils/runtime_paths.go",
+        "common/utils/utils.go",
+        "common/agent/agent.go",
+        "common/websocket/task_manager.go"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "overview/glossary.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/python-scanners.md",
+        "integrations/downstream/task-server.md"
+      ]
+    },
+    {
+      "page": "business/model-redteam.md",
+      "sourcePaths": [
+        "common/websocket/api.go",
+        "common/agent/prompt_tasks.go",
+        "common/agent/parse_cmdline.go",
+        "common/utils/runtime_paths.go",
+        "common/utils/api.go",
+        "common/utils/utils.go",
+        "common/websocket/task_manager.go"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "overview/glossary.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/python-scanners.md",
+        "integrations/downstream/llm-gateway.md"
+      ]
+    },
+    {
+      "page": "business/skill-scan.md",
+      "sourcePaths": [
+        "common/websocket/api.go",
+        "common/agent/skill_task.go",
+        "common/agent/mcp_task.go",
+        "common/agent/parse_cmdline.go",
+        "common/utils/runtime_paths.go",
+        "common/utils/utils.go",
+        "common/websocket/task_manager.go"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "overview/glossary.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/python-scanners.md",
+        "architecture/scan-engine.md"
+      ]
+    },
+    {
+      "page": "contracts/api-reference.md",
+      "sourcePaths": [
+        "common/websocket/server.go",
+        "common/websocket/types.go",
+        "common/websocket/api.go",
+        "common/websocket/mcp_server.go",
+        "common/websocket/update_api.go",
+        "common/apichecker/proxy.go"
+      ],
+      "dependsOn": [
+        "overview/glossary.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "contracts/api/task-api.md",
+        "contracts/api/knowledge-and-models.md",
+        "contracts/api/tasks-and-system.md",
+        "contracts/error-codes.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "contracts/api/knowledge-and-models.md",
+      "sourcePaths": [
+        "common/websocket/knowledge_api.go",
+        "common/websocket/knowledge2_api.go",
+        "common/websocket/model_api.go",
+        "common/websocket/mcp_server.go"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "overview/glossary.md"
+      ],
+      "usedBy": [
+        "contracts/error-codes.md",
+        "contracts/api/tasks-and-system.md"
+      ]
+    },
+    {
+      "page": "contracts/api/task-api.md",
+      "sourcePaths": [
+        "common/websocket/api.go",
+        "common/websocket/task.go",
+        "common/agent/agent_task.go",
+        "common/agent/types.go"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "contracts/error-codes.md",
+        "contracts/api/tasks-and-system.md",
+        "contracts/api/knowledge-and-models.md"
+      ]
+    },
+    {
+      "page": "contracts/api/tasks-and-system.md",
+      "sourcePaths": [
+        "common/websocket/task.go",
+        "common/websocket/sse_manager.go",
+        "common/websocket/task_manager.go",
+        "common/websocket/update_api.go",
+        "common/websocket/version_api.go",
+        "common/websocket/server.go"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "contracts/api/task-api.md"
+      ],
+      "usedBy": [
+        "contracts/error-codes.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "contracts/configuration.md",
+      "sourcePaths": [
+        "common/websocket/config.go",
+        "common/utils/runtime_paths.go",
+        "pkg/database/config.go",
+        "pkg/database/model.go",
+        "common/agent/prompt_tasks.go",
+        "cmd/cli/cmd/webserver.go",
+        "cmd/cli/cmd/api_checker.go",
+        "cmd/cli/cmd/scan.go",
+        "cmd/agent/main.go",
+        "common/websocket/model_api.go",
+        "internal/gologger/gologger.go",
+        "trpc_go.yaml",
+        "docker-compose.yml",
+        "Dockerfile"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "contracts/error-codes.md"
+      ],
+      "usedBy": [
+        "contracts/api/knowledge-and-models.md",
+        "contracts/api/tasks-and-system.md"
+      ]
+    },
+    {
+      "page": "contracts/error-codes.md",
+      "sourcePaths": [
+        "common/websocket/api.go",
+        "common/websocket/task.go",
+        "common/websocket/knowledge_api.go",
+        "common/websocket/knowledge2_api.go",
+        "common/websocket/model_api.go",
+        "common/websocket/server.go",
+        "common/websocket/task_manager.go",
+        "common/websocket/sse_manager.go",
+        "common/agent/parse_cmdline.go",
+        "common/websocket/update_api.go",
+        "common/websocket/version_api.go",
+        "common/apichecker/proxy.go"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "contracts/api/task-api.md"
+      ],
+      "usedBy": [
+        "contracts/configuration.md",
+        "contracts/api/knowledge-and-models.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/api-checker.md",
+      "sourcePaths": [
+        "common/apichecker/proxy.go",
+        "common/apichecker/proxy_transport_test.go",
+        "cmd/cli/cmd/api_checker.go",
+        "services/api_checker/server.py",
+        "services/api_checker/README.md",
+        "common/websocket/server.go"
+      ],
+      "dependsOn": [
+        "integrations/topology-and-mapping.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/downstream/llm-gateway.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/llm-gateway.md",
+      "sourcePaths": [
+        "common/utils/models/openai.go",
+        "common/utils/models/openai_stream_retry_test.go",
+        "common/websocket/model_api.go",
+        "common/agent/tasks.go",
+        "pkg/database/model.go",
+        "internal/mcp/plugins.go"
+      ],
+      "dependsOn": [
+        "integrations/topology-and-mapping.md",
+        "architecture/data-and-adapter.md"
+      ],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/downstream/task-server.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/python-scanners.md",
+      "sourcePaths": [
+        "common/agent/mcp_task.go",
+        "common/agent/prompt_tasks.go",
+        "common/agent/agent_task.go",
+        "common/agent/skill_task.go",
+        "common/agent/parse_cmdline.go",
+        "mcp-scan/mcp_scan/utils/aig_logger.py",
+        "agent-scan/agent_scan/utils/aig_logger.py",
+        "skill-scan/skill_scan/utils/aig_logger.py",
+        "AIG-PromptSecurity/cli/aig_logger.py",
+        "AIG-PromptSecurity/cli_run.py",
+        "AIG-PromptSecurity/cli/red_team_runner.py",
+        "AIG-PromptSecurity/deepteam/red_teamer/red_teamer.py",
+        "mcp-scan/mcp_scan/main.py",
+        "agent-scan/agent_scan/main.py",
+        "skill-scan/skill_scan/main.py",
+        "common/utils/runtime_paths.go",
+        "common/utils/utils.go"
+      ],
+      "dependsOn": [
+        "integrations/topology-and-mapping.md",
+        "architecture/scan-engine.md"
+      ],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/downstream/task-server.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/task-server.md",
+      "sourcePaths": [
+        "common/utils/api.go",
+        "common/websocket/server.go",
+        "common/websocket/task.go",
+        "common/websocket/knowledge_api.go",
+        "common/agent/parse_cmdline.go",
+        "common/agent/mcp_task.go",
+        "common/agent/prompt_tasks.go",
+        "common/agent/skill_task.go",
+        "common/runner/runner.go",
+        "pkg/vulstruct/advisory.go"
+      ],
+      "dependsOn": [
+        "integrations/topology-and-mapping.md",
+        "architecture/agent-worker.md"
+      ],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/downstream/python-scanners.md"
+      ]
+    },
+    {
+      "page": "integrations/index.md",
+      "sourcePaths": [
+        "common/websocket/server.go",
+        "common/websocket/task_manager.go",
+        "common/agent/agent.go",
+        "common/utils/api.go",
+        "common/utils/models/openai.go",
+        "common/apichecker/proxy.go",
+        "common/websocket/update_api.go",
+        "common/utils/chromium/screenshot.go",
+        "cmd/cli/cmd/api_checker.go"
+      ],
+      "dependsOn": [
+        "overview/glossary.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "integrations/downstream/python-scanners.md",
+        "integrations/downstream/llm-gateway.md",
+        "integrations/downstream/task-server.md",
+        "integrations/downstream/api-checker.md"
+      ]
+    },
+    {
+      "page": "integrations/topology-and-mapping.md",
+      "sourcePaths": [
+        "common/websocket/api.go",
+        "common/websocket/task.go",
+        "common/websocket/task_manager.go",
+        "common/agent/types.go",
+        "common/agent/agent.go",
+        "common/agent/mcp_task.go",
+        "common/agent/prompt_tasks.go",
+        "common/agent/agent_task.go",
+        "common/agent/skill_task.go",
+        "common/agent/parse_cmdline.go",
+        "common/websocket/server.go"
+      ],
+      "dependsOn": [
+        "overview/glossary.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/downstream/python-scanners.md",
+        "integrations/downstream/llm-gateway.md",
+        "integrations/downstream/task-server.md",
+        "integrations/downstream/api-checker.md"
+      ]
+    },
+    {
+      "page": "operations/boundary.md",
+      "sourcePaths": [
+        "go.mod",
+        ".wally/docs/overview/glossary.md",
+        "common/websocket/server.go",
+        "common/websocket/update_api.go",
+        "common/websocket/config.go",
+        "common/utils/runtime_paths.go",
+        "common/utils/utils.go",
+        "common/agent/parse_cmdline.go",
+        "common/agent/skill_task.go",
+        "pkg/database/config.go",
+        "pkg/database/model.go",
+        "internal/options/banner.go",
+        "common/websocket/version_api.go",
+        "trpc_go.yaml",
+        "Dockerfile",
+        "Dockerfile_Agent",
+        "services/api_checker/server.py",
+        "agent-scan/agent_scan/main.py",
+        "skill-scan/skill_scan/main.py"
+      ],
+      "dependsOn": [
+        "overview/glossary.md",
+        "operations/dev-and-test.md"
+      ],
+      "usedBy": [
+        "operations/pitfalls-and-adr.md",
+        "operations/deployment-and-runtime.md"
+      ]
+    },
+    {
+      "page": "operations/deployment-and-runtime.md",
+      "sourcePaths": [
+        "Dockerfile",
+        "Dockerfile_Agent",
+        "docker-compose.yml",
+        "docker-compose.images.yml",
+        "start.sh",
+        "scripts/start_agent_container.sh",
+        "common/websocket/server.go",
+        "common/websocket/agent.go",
+        "common/websocket/config.go",
+        "pkg/database/config.go",
+        "trpc_go.yaml",
+        "services/api_checker/server.py",
+        "common/websocket/update_api.go",
+        "common/utils/runtime_paths.go",
+        ".github/workflows/create-release.yml"
+      ],
+      "dependsOn": [
+        "operations/dev-and-test.md",
+        "overview/glossary.md"
+      ],
+      "usedBy": [
+        "operations/runbook-and-observability.md",
+        "devops/test-env-deploy.md",
+        "devops/env.md"
+      ]
+    },
+    {
+      "page": "operations/dev-and-test.md",
+      "sourcePaths": [
+        "CODEBUDDY.md",
+        "go.mod",
+        ".github/workflows/go-test.yml",
+        ".github/workflows/yaml-lint.yml",
+        ".github/workflows/docker-publish.yml",
+        ".github/workflows/create-release.yml",
+        "cmd/yamlcheck/main.go",
+        "common/utils/runtime_paths.go",
+        "common/utils/utils.go",
+        "common/websocket/api_test.go",
+        "common/websocket/update_api_test.go",
+        "pkg/database/config.go",
+        "docker-compose.yml",
+        "docker-compose.images.yml",
+        "Dockerfile",
+        "Dockerfile_Agent",
+        "start.sh",
+        "scripts/publish_pypi.py",
+        "agent-scan/README.md",
+        "mcp-scan/README.md"
+      ],
+      "dependsOn": [
+        "overview/glossary.md"
+      ],
+      "usedBy": [
+        "operations/deployment-and-runtime.md",
+        "unittest/unittest.md",
+        "integration_test/integration_test.md"
+      ]
+    },
+    {
+      "page": "operations/pitfalls-and-adr.md",
+      "sourcePaths": [
+        "common/websocket/task_manager.go",
+        "common/websocket/server.go",
+        "common/websocket/websocket.go",
+        "common/websocket/agent.go",
+        "common/agent/agent.go",
+        "pkg/database/config.go",
+        "pkg/database/agent.go",
+        "internal/options/options.go",
+        "cmd/cli/cmd/scan.go",
+        "common/agent/skill_task.go",
+        "common/agent/parse_cmdline.go",
+        "common/runner/runner.go",
+        "agent-scan/agent_scan/main.py",
+        "skill-scan/skill_scan/main.py",
+        "skill-scan/skill_scan/utils/aig_logger.py",
+        "Dockerfile"
+      ],
+      "dependsOn": [
+        "operations/runbook-and-observability.md",
+        "overview/glossary.md"
+      ],
+      "usedBy": [
+        "operations/boundary.md",
+        "architecture/agent-worker.md"
+      ]
+    },
+    {
+      "page": "operations/runbook-and-observability.md",
+      "sourcePaths": [
+        "trpc_go.yaml",
+        "common/websocket/version_api.go",
+        "common/websocket/update_api.go",
+        "common/websocket/sse_manager.go",
+        "common/websocket/api.go",
+        "common/websocket/task_manager.go",
+        "common/websocket/agent.go",
+        "common/websocket/server.go",
+        "common/agent/parse_cmdline.go",
+        "common/utils/runtime_paths.go",
+        "pkg/database/task.go",
+        "pkg/database/config.go",
+        "services/api_checker/server.py"
+      ],
+      "dependsOn": [
+        "operations/deployment-and-runtime.md",
+        "overview/glossary.md"
+      ],
+      "usedBy": [
+        "operations/pitfalls-and-adr.md",
+        "devops/test-env-deploy.md",
+        "integration_test/integration_test.md"
+      ]
+    },
+    {
+      "page": "overview/business-architecture.md",
+      "sourcePaths": [
+        "common/websocket/api.go",
+        "common/websocket/task_manager.go",
+        "common/agent/types.go",
+        "common/runner/runner.go",
+        "common/fingerprints/parser/synax.go",
+        "pkg/database/task.go"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "business/index.md",
+        "business/domain-models/index.md"
+      ]
+    },
+    {
+      "page": "overview/callchain-panorama.md",
+      "sourcePaths": [
+        "common/websocket/api.go",
+        "common/websocket/task_manager.go",
+        "common/websocket/agent.go",
+        "common/agent/agent.go",
+        "common/agent/parse_cmdline.go",
+        "common/agent/tasks.go",
+        "common/runner/runner.go",
+        "common/utils/api.go"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "contracts/error-codes.md"
+      ]
+    },
+    {
+      "page": "overview/glossary.md",
+      "sourcePaths": [
+        "common/agent/types.go",
+        "common/websocket/task.go",
+        "common/websocket/task_manager.go",
+        "pkg/database/task.go",
+        "common/fingerprints/parser/parser.go"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "business/domain-models/index.md",
+        "contracts/api-reference.md"
+      ]
+    },
+    {
+      "page": "overview/system-architecture.md",
+      "sourcePaths": [
+        "cmd/cli/cmd/webserver.go",
+        "common/websocket/server.go",
+        "cmd/agent/main.go",
+        "common/agent/agent.go",
+        "common/websocket/task_manager.go",
+        "pkg/database/config.go",
+        "common/utils/runtime_paths.go"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "architecture/index.md",
+        "integrations/index.md"
+      ]
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "unresolvedRefs": 0,
+    "truncatedPages": 0,
+    "duplicatePairs": 0,
+    "gates": {
+      "G1_header_human_and_meta": "PASS",
+      "G2_coverage_and_contracts": "PASS",
+      "G3_closure_and_anchoring": "PASS",
+      "G4_depth_dedup_and_lang": "PASS",
+      "G5_mermaid_safety": "PASS"
+    }
+  }
+}
